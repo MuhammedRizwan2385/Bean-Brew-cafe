@@ -20,52 +20,53 @@
 
    
 
+    <style>
+      html { scroll-padding-top: 80px; }
+      #viewmenu { scroll-margin-top: 100px; }
+      .hero {
+        min-height: 90vh;
+        background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=80') center / cover;
+        background-color: #2b1d14; /* shows while the photo loads */
+      }
+      .hero h1 { font-size: clamp(2.5rem, 9vw, 5rem); }
+      .section-title { font-size: clamp(2rem, 6vw, 3.5rem); }
+      .menu-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+      .gallery-img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+      @media (max-width: 575.98px) {
+        .hero .btn { display: block; width: 100%; margin: 0 0 .75rem; }
+        .hero small { font-size: .75rem; }
+      }
+    </style>
+
 </head>
 <body > 
     
     
     <!-- 1. NavBar -->
-     <nav class=" navbar bg-dark sticky-top m-0">
-        <div class="container-fluid p-2 ps-5 ms-5 ">            
-          <h1 class="fs-2"><i class="bi bi-cup-hot-fill text-warning fw-bolder"> <span class="fw-bold text-white ">Bean & Brew</span></i></h1>
-           
-          <ul class="nav text-decoration-none text-white d-flex justify-items-evenly gap-5 me-5 pe-5">
-                <li class="nav-item ">
-                    <a class="text-decoration-none text-white"  href="#">Home</a>
-                </li>
-                 <li class="nav-item ">
-                    <a class="text-decoration-none text-white"  href="#ourstory">About</a>
-                </li>
-                <li class="nav-item ">
-                    <a class="text-decoration-none text-white"  href="#menu">Menu</a>
-                </li>
-                <li class="nav-item ">
-                    <a class="text-decoration-none text-white"  href="#gallery">Gallery</a>
-                </li>
-                <li class="nav-item ">
-                    <a class="text-decoration-none text-white"  href="#reviews">Reviews</a>
-                </li>
-                <li class="nav-item ">
-                    <a class="text-decoration-none text-white"  href="#contact">Contact</a>
-                </li>
-                
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container py-1">
+            <a class="navbar-brand fs-3 fw-bold" href="#">
+                <i class="bi bi-cup-hot-fill text-warning"></i> Bean &amp; Brew
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto gap-lg-4">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ourstory">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
-                
-
-               
-                
-                
-                
             </div>
-
-        
-</nav>
+        </div>
+    </nav>
 
 <!-- banner -->
-<section id="home" class="text-white d-flex align-items-center" style="min-height: 90vh;
-        background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1800&amp;q=80');
-        background-size: cover;
-        background-position: center;">
+<section id="home" class="hero text-white d-flex align-items-center py-5">
 
         <div class="container">
 
@@ -114,12 +115,7 @@
                         </a>
 
 
-                        <a href="#contact " class="text-decoration-none text-white"><button class="btn btn-outline-light btn-lg" >
-
-                            Reserve a Table
-                            </a>
-
-                        </button>
+                        <a href="#contact" class="btn btn-outline-light btn-lg">Reserve a Table</a>
 
                     </div>
 
@@ -178,60 +174,48 @@
 
     </section>
 
-<div class="row container-fluid">
-
-</div>
-
 <!-- our story -->
 
-        <section id="ourstory" >
-            <div class="d-flex justify-content-center align-item-center m-3 mt-5">
-            <span class="badge text-bg-warning fs-4 rounded-3">OUR STORY</span>
-            </div>
-            <div class="row container-fluid">
-                
-                <div class="col-5">
-                    <img class=" my-5 ms-5   img-fluid rounded-4 shadow-lg " src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=80" width="700px" height="600 px" alt="">
+        <section id="ourstory" class="py-5">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <span class="badge text-bg-warning fs-4 rounded-3">OUR STORY</span>
                 </div>
-                <div class="col"></div>
-                <div class="col-5">
-                    
-                    <h1 class="display-4 mt-5 fw-bold">A Place Where<br>Coffee Meets People </h1>
-                    <p class="text-light-emphasis fs-5">
-                     Bean & Brew started with one simple idea: create a place where everyone feels at home.
-                    </p >
-                    <p class="text-secondary fs-5 ">From carefully selected coffee beans to freshly prepared food, we believe every little detail matters. Whether you're meeting friends, working, studying, or simply enjoying some quiet time, our café is always ready to welcome you.</p>
-                    <p class="fs-6"><i class="bi bi-check-circle-fill text-success"></i> Freshly roasted coffee beans.<br>
-                       <i class="bi bi-check-circle-fill text-success"></i> Fresh food prepared every day.<br>
-                       <i class="bi bi-check-circle-fill text-success"></i> Comfortable and relaxing atmosphere.<br>
-                       <a class="text-decoration-none" href="#"><button class="btn btn-dark btn-lg text-white rounded-3 shadow-md mt-4">Learn More About Us</button></a>
-                    </p>
-                         
-                    
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-12 col-lg-6">
+                        <img class="img-fluid w-100 rounded-4 shadow-lg" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=80" alt="Inside the Bean &amp; Brew cafe">
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <h2 class="section-title fw-bold">A Place Where<br>Coffee Meets People</h2>
+                        <p class="text-light-emphasis fs-5">Bean &amp; Brew started with one simple idea: create a place where everyone feels at home.</p>
+                        <p class="text-secondary fs-5">From carefully selected coffee beans to freshly prepared food, we believe every little detail matters. Whether you're meeting friends, working, studying, or simply enjoying some quiet time, our café is always ready to welcome you.</p>
+                        <p>
+                            <i class="bi bi-check-circle-fill text-success"></i> Freshly roasted coffee beans.<br>
+                            <i class="bi bi-check-circle-fill text-success"></i> Fresh food prepared every day.<br>
+                            <i class="bi bi-check-circle-fill text-success"></i> Comfortable and relaxing atmosphere.
+                        </p>
+                        <a href="#" class="btn btn-dark btn-lg rounded-3 shadow mt-2">Learn More About Us</a>
+                    </div>
                 </div>
-                <div class="col"></div>
             </div>
-            
-            
-
         </section>
 
         <!-- highlights -->
          <section>
-            <div class="row container-fluid bg-dark d-flex flex-columns justify-content-between align-items-center m-0 p-5">
-               <div class="col-3">
+            <div class="row g-4 bg-dark text-center m-0 px-2 pt-2 pb-5">
+               <div class="col-6 col-lg-3">
                 <h1 class="text-warning fw-bolder">10+</h1>
                 <h4 class="text-white fw-bold"> Years of Experience</h4>
                </div>
-               <div class="col-3">
+               <div class="col-6 col-lg-3">
                 <h1 class="text-warning fw-bolder">25+</h1>
                 <h4 class="text-white fw-bold"> Coffee Varieties</h4>
                </div>
-               <div class="col-3">
+               <div class="col-6 col-lg-3">
                 <h1 class="text-warning fw-bolder">50K+</h1>
                 <h4 class="text-white fw-bold"> Happy Customers</h4>
                </div>
-               <div class="col-3">
+               <div class="col-6 col-lg-3">
                 <h1 class="text-warning fw-bolder">4.9/5</h1>
                 <h4 class="text-white fw-bold"> Average Rating</h4>
                </div>
@@ -249,73 +233,88 @@
              <h1 class="display-4  fw-bold text-center">Something For Everyone</h1>
                 <p class="text-light-emphasis fs-5 text-center pb-3">From your morning coffee to your evening dessert.</p>
 
-            <!-- first row of menu -->
-            <div class="row container-fluid d-flex flex-columns justify-content-around mt-3">
-
-                <div class="card w-25 h-25 mb-3" >
-                        <img src="./images/capuccino.avif" class="card-img-top mt-2" alt="..." height="350px ">
-                        <div class="card-body">
-                            <h5 class="card-title">Cappuccino</h5>
-                            <p class="card-text">Rich espresso blended with steamed milk and creamy foam.</p><br>
-                            <p><span class="fw-bold fs-4">₹150</span>      <a href="#" class="btn btn-dark  text-white  ms-5">Add to Order</a></p>
-                            
+            <!-- menu cards: 1 column on phones, 2 on tablets, 3 on laptops -->
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./images/capuccino.avif" class="card-img-top menu-img" alt="Cappuccino">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Cappuccino</h5>
+                                <p class="card-text">Rich espresso blended with steamed milk and creamy foam.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="fw-bold fs-4">₹150</span>
+                                    <a href="#" class="btn btn-dark">Add to Order</a>
+                                </div>
+                            </div>
                         </div>
-                </div>
-
-                <div class="card w-25 h-25 mb-3" >
-                        <img src="./images/classic latte.avif" class="card-img-top mt-2" alt="..." height="350px ">
-                        <div class="card-body">
-                            <h5 class="card-title">Classic Latte</h5>
-                            <p class="card-text"> Smooth espresso with steamed milk and a delicate foam layer.</p><br>
-                            <p><span class="fw-bold fs-4">₹160</span>      <a href="#" class="btn btn-dark  text-white  ms-5">Add to Order</a></p>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./images/classic latte.avif" class="card-img-top menu-img" alt="Classic Latte">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Classic Latte</h5>
+                                <p class="card-text">Smooth espresso with steamed milk and a delicate foam layer.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="fw-bold fs-4">₹160</span>
+                                    <a href="#" class="btn btn-dark">Add to Order</a>
+                                </div>
+                            </div>
                         </div>
-                </div>
-
-                <div class="card w-25 h-25 mb-3" >
-                        <img src="./images/iced coffee.avif" class="card-img-top mt-2" alt="..." height="350px ">
-                        <div class="card-body">
-                            <h5 class="card-title">Iced Coffee</h5>
-                            <p class="card-text">Cold brewed coffee served chilled with milk and ice.</p><br>
-                            <p><span class="fw-bold fs-4">₹170</span>      <a href="#" class="btn btn-dark  text-white  ms-5">Add to Order</a></p>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./images/iced coffee.avif" class="card-img-top menu-img" alt="Iced Coffee">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Iced Coffee</h5>
+                                <p class="card-text">Cold brewed coffee served chilled with milk and ice.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="fw-bold fs-4">₹170</span>
+                                    <a href="#" class="btn btn-dark">Add to Order</a>
+                                </div>
+                            </div>
                         </div>
-                </div>
-                
-
-            </div>
-
-          <!-- second row of menu -->
-
-          <div class="row container-fluid d-flex flex-columns justify-content-around mt-3">
-
-                <div class="card w-25 h-25 mb-3" >
-                        <img src="./images/pancake.avif" class="card-img-top mt-2" alt="..." height="350px ">
-                        <div class="card-body">
-                            <h5 class="card-title">Pancake Stack</h5>
-                            <p class="card-text">Fluffy pancakes served with berries, butter and maple syrup.</p><br>
-                            <p><span class="fw-bold fs-4">₹220</span>      <a href="#" class="btn btn-dark  text-white  ms-5">Add to Order</a></p>
-                            
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./images/pancake.avif" class="card-img-top menu-img" alt="Pancake Stack">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Pancake Stack</h5>
+                                <p class="card-text">Fluffy pancakes served with berries, butter and maple syrup.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="fw-bold fs-4">₹220</span>
+                                    <a href="#" class="btn btn-dark">Add to Order</a>
+                                </div>
+                            </div>
                         </div>
-                </div>
-
-                <div class="card w-25 h-25 mb-3" >
-                        <img src="./images/sandwich.avif" class="card-img-top mt-2" alt="..." height="350px ">
-                        <div class="card-body">
-                            <h5 class="card-title">Grilled Sandwich</h5>
-                            <p class="card-text"> Toasted bread filled with vegetables, cheese and herbs.</p><br>
-                            <p><span class="fw-bold fs-4">₹180</span>      <a href="#" class="btn btn-dark  text-white  ms-5">Add to Order</a></p>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./images/sandwich.avif" class="card-img-top menu-img" alt="Grilled Sandwich">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Grilled Sandwich</h5>
+                                <p class="card-text">Toasted bread filled with vegetables, cheese and herbs.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="fw-bold fs-4">₹180</span>
+                                    <a href="#" class="btn btn-dark">Add to Order</a>
+                                </div>
+                            </div>
                         </div>
-                </div>
-
-                <div class="card w-25 h-25 mb-3" >
-                        <img src="./images/chocolate cake.avif" class="card-img-top mt-2" alt="..." height="350px ">
-                        <div class="card-body">
-                            <h5 class="card-title">Chocolate Cake</h5>
-                            <p class="card-text">Rich chocolate cake layered with smooth chocolate cream.</p><br>
-                            <p><span class="fw-bold fs-4">₹180</span>      <a href="#" class="btn btn-dark  text-white  ms-5">Add to Order</a></p>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./images/chocolate cake.avif" class="card-img-top menu-img" alt="Chocolate Cake">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Chocolate Cake</h5>
+                                <p class="card-text">Rich chocolate cake layered with smooth chocolate cream.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="fw-bold fs-4">₹180</span>
+                                    <a href="#" class="btn btn-dark">Add to Order</a>
+                                </div>
+                            </div>
                         </div>
+                    </div>
                 </div>
-                
-
             </div>
 
             <!-- modal -->
@@ -326,14 +325,14 @@
 
                     <!-- Modal -->
                     <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                    <div class="modal-dialog modal-dialog-scrollable">
+                    <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
                         <div class="modal-content">
                         <div class="modal-header">
                             <h1 class="modal-title fs-5" id="exampleModalLabel">Bean & Brew Full Menu</h1>
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                         </div>
                         <div class="modal-body">
-                        <h4 fw-bold><i class="bi bi-cup-hot"></i> Coffee</h4>
+                        <h4 class="fw-bold"><i class="bi bi-cup-hot"></i> Coffee</h4>
                         <hr>
                         <div class="row d-flex justify-content-evenly ">
                             <div class="col align-items-start">
@@ -357,7 +356,7 @@
                         </div>
                         <hr>
 
-                        <h4 fw-bold><i class="bi bi-egg-fried"></i> Breakfast</h4>
+                        <h4 class="fw-bold"><i class="bi bi-egg-fried"></i> Breakfast</h4>
                         <hr>
                         <div class="row d-flex justify-content-evenly ">
                             <div class="col align-items-start">
@@ -384,7 +383,7 @@
                         </div>
                         <hr>
 
-                        <h4 fw-bold><i class="bi bi-cake2"></i></i> Desserts</h4>
+                        <h4 class="fw-bold"><i class="bi bi-cake2"></i> Desserts</h4>
                         <hr>
                         <div class="row d-flex justify-content-evenly ">
                             <div class="col align-items-start">
@@ -432,39 +431,18 @@
              <h1 class="display-4  fw-bold text-center">A Glimpse of Bean & Brew</h1>
                 <p class="text-light-emphasis fs-5 text-center pb-3">Coffee, food, people and good memories.</p>
 
-            <!-- first row of gallery -->
-            <div class="row d-flex flex-columns justify-content-around mt-3 mx-5 ">
-
-                <div class="col-4 " >
-                    <img src="./images/g1.jpg" class="card-img-top mt-2 rounded-3 shadow-lg" alt="..."  width="100%">
+            <!-- gallery: 2 columns on phones, 3 from tablet up -->
+            <div class="container pb-4">
+                <div class="row row-cols-2 row-cols-md-3 g-2 g-md-3">
+                    <div class="col"><img src="./images/g1.jpg" class="gallery-img rounded-3 shadow-lg" alt="Gallery photo 1"></div>
+                    <div class="col"><img src="./images/g2.avif" class="gallery-img rounded-3 shadow-lg" alt="Gallery photo 2"></div>
+                    <div class="col"><img src="./images/g-3.avif" class="gallery-img rounded-3 shadow-lg" alt="Gallery photo 3"></div>
+                    <div class="col"><img src="./images/g-4.avif" class="gallery-img rounded-3 shadow-lg" alt="Gallery photo 4"></div>
+                    <div class="col"><img src="./images/g-5.avif" class="gallery-img rounded-3 shadow-lg" alt="Gallery photo 5"></div>
+                    <div class="col"><img src="./images/g-6.avif" class="gallery-img rounded-3 shadow-lg" alt="Gallery photo 6"></div>
                 </div>
-                <div class="col-4">
-                    <img src="./images/g2.avif" class="card-img-top mt-2 rounded-3 shadow-lg" alt="..."  width="100%">
-                </div>
-                <div class="col-4">
-                    <img src="./images/g-3.avif" class="card-img-top mt-2 rounded-3 shadow-lg" alt="..."  width="100%">
-                </div>
-                        
-                        
-           </div>
-           <!-- second row of gallery -->
-            <div class="row d-flex flex-columns justify-content-around mt-3 mx-5 ">
-
-                <div class="col-4 " >
-                    <img src="./images/g-4.avif" class="card-img-top mt-2 rounded-3 shadow-lg" alt="..."  width="100%">
-                </div>
-                <div class="col-4">
-                    <img src="./images/g-5.avif" class="card-img-top mt-2 rounded-3 shadow-lg" alt="..."  width="100%" height="550px">
-                </div>
-                <div class="col-4">
-                    <img src="./images/g-6.avif" class="card-img-top mt-2 rounded-3 shadow-lg" alt="..."  width="100%">
-                </div>
-                        
-                        
-           </div>
-
-
-           </section>
+            </div>
+        </section>
 
 
            <!-- reviews -->
@@ -476,17 +454,18 @@
                 </div>
                 <h1 class="display-4  fw-bold text-center">What Our Guests Say</h1>
                 
-                <div class="row container-fluid d-flex flex-columns justify-content-around mt-3">
+                <div class="container">
+                <div class="row row-cols-1 row-cols-lg-3 g-4 mt-1">
 
-                    <div class="card w-25 h-25 mb-3 pt-3 mt-3" >
+                    <div class="col"><div class="card h-100 pt-3">
                         <div class="card-body">
                             <p class="card-text text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
                             <p>"The coffee was absolutely amazing. The atmosphere is peaceful and the staff were very friendly."</p>
                             <hr>
                             <span class="badge rounded-circle text-bg-dark">AS</span>  Ananya S.
                         </div>
-                    </div>
-                    <div class="card w-25 h-25 mb-3 pt-3 mt-3" >
+                    </div></div>
+                    <div class="col"><div class="card h-100 pt-3">
                         <div class="card-body">
                             <p class="card-text text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
                             <p>"A perfect place to work and relax. Great Wi-Fi, delicious coffee and an amazing ambience."
@@ -495,8 +474,8 @@
                             <hr>
                             <span class="badge rounded-circle text-bg-dark">RK</span>  Rahul K.
                         </div>
-                    </div>
-                    <div class="card w-25 h-25 mb-3 pt-3 mt-3" >
+                    </div></div>
+                    <div class="col"><div class="card h-100 pt-3">
                         <div class="card-body">
                             <p class="card-text text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
                             <p>"Loved the food and the atmosphere. Their chocolate cake is a must try!"
@@ -505,8 +484,9 @@
                             <hr>
                             <span class="badge rounded-circle text-bg-dark">AS</span>  Priya M
                         </div>
-                    </div>
+                    </div></div>
 
+                </div>
                 </div>
 
 
@@ -536,7 +516,7 @@
             </div>
 
 
-            <div class="row g-5">
+            <div class="row g-4 g-lg-5">
 
 
                 <!-- CONTACT INFORMATION -->
@@ -843,5 +823,12 @@
         <!-- Copyright -->
         </footer>
         <!-- Footer -->
+    <script>
+      // close the mobile menu after a link is tapped
+      document.querySelectorAll('#mainNav .nav-link').forEach(link => link.addEventListener('click', () => {
+        const menu = document.getElementById('mainNav');
+        if (menu.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      }));
+    </script>
 </body>
 </html>
